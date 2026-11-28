@@ -13,7 +13,7 @@ const [producto] = web3.PublicKey.findProgramAddressSync(
 // Crear tienda solo si no existe
 if (!(await pg.connection.getAccountInfo(tienda))) {
   await pg.program.methods
-    .crearTienda("Tienda Chingona")
+    .crearTienda("Tienda")
     .accounts({
       tienda,
       dueno: duenoPk,
