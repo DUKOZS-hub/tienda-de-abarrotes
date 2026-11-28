@@ -5,7 +5,7 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-tiendachingona = "11111111111111111111111111111111"
+tienda= "11111111111111111111111111111111"
 
 [provider]
 cluster = "devnet"
